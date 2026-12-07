@@ -41,6 +41,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat: support an existing Secret for the credentials (chart 0.7.0)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/16) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (today)
 - [docs: priority_class_name alone does not roll the instances](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/22) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (3 days ago)
 - [feat: optional priority_class_name and affinity](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/21) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (3 days ago)
 - [Update dependency astro to v7 [SECURITY]](https://github.com/pascalinthecloud/test-astro-for-docs/pull/4) on [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) (4 days ago)
@@ -50,7 +51,6 @@
 - [chore(deps): lock file maintenance](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster/pull/112) on [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) (6 days ago)
 - [chore(deps): lock file maintenance](https://github.com/pascalinthecloud/sicherge.cloud/pull/11) on [pascalinthecloud/sicherge.cloud](https://github.com/pascalinthecloud/sicherge.cloud) (6 days ago)
 - [Lock file maintenance](https://github.com/pascalinthecloud/test-astro-for-docs/pull/2) on [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) (6 days ago)
-- [chore(deps): lock file maintenance](https://github.com/pascalinthecloud/terrastrata/pull/75) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (6 days ago)
 
 #### 📓 Gists I wrote
 

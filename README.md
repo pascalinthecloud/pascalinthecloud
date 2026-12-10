@@ -28,7 +28,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fosrl/apple](https://github.com/fosrl/apple) ([mac-0.16.1](https://github.com/fosrl/apple/releases/tag/mac-0.16.1), today) - Pangolin client for Apple devices
+- [fosrl/apple](https://github.com/fosrl/apple) ([mac-0.16.2](https://github.com/fosrl/apple/releases/tag/mac-0.16.2), today) - Pangolin client for Apple devices
 - [ovh/terraform-provider-ovh](https://github.com/ovh/terraform-provider-ovh) ([v2.27.0](https://github.com/ovh/terraform-provider-ovh/releases/tag/v2.27.0), 1 day ago) - 🚀 Terraform Provider for OVHcloud ☁️  - Manage your cloud infrastructure, domains, and services as code. Provision and configure OVHcloud resources with the power of Infrastructure as Code (IaC). Automate your entire OVHcloud stack effortlessly.
 - [rustfs/console](https://github.com/rustfs/console) ([v0.1.48](https://github.com/rustfs/console/releases/tag/v0.1.48), 1 day ago) - A modern, responsive web management console for RustFS distributed file system, built with Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS v4 + shadcn/ui.
 - [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) ([v0.125.2](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.2), 1 day ago) - Terraform / OpenTofu Provider for Proxmox VE

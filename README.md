@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management. (1 week ago)
-- [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes. (1 week ago)
-- [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) - Terraform module to provision a Kubernetes cluster on Proxmox using Talos Linux. Automates node creation, Talos configuration, and integration with Proxmox, providing a secure and lightweight environment for homelabs or production use. Ideal for streamlined Kubernetes setup and management. (2 weeks ago)
-- [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) -  (2 weeks ago)
+- [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes. (today)
+- [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management. (today)
+- [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) -  (today)
+- [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) - A minimal Docker image with awscli, kubectl, curl, unzip & xxd based on Debian Slim. (today)
+- [pascalinthecloud/paperless-sane-consumer](https://github.com/pascalinthecloud/paperless-sane-consumer) -  (today)
+- [pascalinthecloud/personal-network-debugging-image](https://github.com/pascalinthecloud/personal-network-debugging-image) -  (today)
+- [pascalinthecloud/helm-bookstack-s3-backup](https://github.com/pascalinthecloud/helm-bookstack-s3-backup) - A Helm chart for automating Bookstack backups to a S3 bucket in Kubernetes. (today)
+- [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) - Terraform module to provision a Kubernetes cluster on Proxmox using Talos Linux. Automates node creation, Talos configuration, and integration with Proxmox, providing a secure and lightweight environment for homelabs or production use. Ideal for streamlined Kubernetes setup and management. (today)
 - [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) - terrastrata is a lightweight self-hosted proxy that implements the Terraform Network Mirror Protocol. It fetches providers from the public registry on demand, caches them locally and in S3-compatible object storage, and serves subsequent requests entirely from cache — no repeated upstream calls, no internet dependency after first use. (2 weeks ago)
 - [pascalinthecloud/terraform-proxmox-vm](https://github.com/pascalinthecloud/terraform-proxmox-vm) - Terraform/OpenTofu module for Proxmox VE virtual machines with cloud-init: clone a template or import a cloud image, multiple disks and NICs, generated or custom cloud-config. (2 weeks ago)
-- [pascalinthecloud/sicherge.cloud](https://github.com/pascalinthecloud/sicherge.cloud) - Repository for hosting the content of sicherge.cloud on GitHub Pages (2 weeks ago)
-- [pascalinthecloud/FioDash](https://github.com/pascalinthecloud/FioDash) - Simple tool collecting fio results from multiple servers running on docker. (1 month ago)
-- [pascalinthecloud/.github](https://github.com/pascalinthecloud/.github) - Default community health files (SECURITY.md) for all public repos of pascalinthecloud. (1 month ago)
-- [ovh/terraform-provider-ovh](https://github.com/ovh/terraform-provider-ovh) - 🚀 Terraform Provider for OVHcloud ☁️  - Manage your cloud infrastructure, domains, and services as code. Provision and configure OVHcloud resources with the power of Infrastructure as Code (IaC). Automate your entire OVHcloud stack effortlessly. (1 month ago)
 
 #### 🌱 My latest projects
 
@@ -28,29 +28,29 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) ([helm-paperless-s3-backup-0.7.1](https://github.com/pascalinthecloud/helm-paperless-s3-backup/releases/tag/helm-paperless-s3-backup-0.7.1), today) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes.
+- [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) ([v1.0.10](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/releases/tag/v1.0.10), today) - A minimal Docker image with awscli, kubectl, curl, unzip & xxd based on Debian Slim.
+- [pascalinthecloud/paperless-sane-consumer](https://github.com/pascalinthecloud/paperless-sane-consumer) ([v1.1.3](https://github.com/pascalinthecloud/paperless-sane-consumer/releases/tag/v1.1.3), today) - 
 - [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) ([v0.127.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.127.0), today) - Terraform / OpenTofu Provider for Proxmox VE
 - [rustfs/console](https://github.com/rustfs/console) ([v0.1.51](https://github.com/rustfs/console/releases/tag/v0.1.51), 2 days ago) - A modern, responsive web management console for RustFS distributed file system, built with Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS v4 + shadcn/ui.
 - [ovh/terraform-provider-ovh](https://github.com/ovh/terraform-provider-ovh) ([v3.0.0-rc.1](https://github.com/ovh/terraform-provider-ovh/releases/tag/v3.0.0-rc.1), 4 days ago) - 🚀 Terraform Provider for OVHcloud ☁️  - Manage your cloud infrastructure, domains, and services as code. Provision and configure OVHcloud resources with the power of Infrastructure as Code (IaC). Automate your entire OVHcloud stack effortlessly.
 - [ubiquiti-community/terraform-provider-unifi](https://github.com/ubiquiti-community/terraform-provider-unifi) ([v0.70.2](https://github.com/ubiquiti-community/terraform-provider-unifi/releases/tag/v0.70.2), 4 days ago) - Terraform provider for Unifi :satellite:
 - [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) ([v0.4.0](https://github.com/pascalinthecloud/terraform-module-cnpg-database/releases/tag/v0.4.0), 1 week ago) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management.
 - [fosrl/apple](https://github.com/fosrl/apple) ([mac-0.16.2](https://github.com/fosrl/apple/releases/tag/mac-0.16.2), 1 week ago) - Pangolin client for Apple devices
-- [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) ([helm-paperless-s3-backup-0.7.0](https://github.com/pascalinthecloud/helm-paperless-s3-backup/releases/tag/helm-paperless-s3-backup-0.7.0), 1 week ago) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes.
 - [pascalinthecloud/terraform-proxmox-vm](https://github.com/pascalinthecloud/terraform-proxmox-vm) ([v1.0.0](https://github.com/pascalinthecloud/terraform-proxmox-vm/releases/tag/v1.0.0), 2 weeks ago) - Terraform/OpenTofu module for Proxmox VE virtual machines with cloud-init: clone a template or import a cloud image, multiple disks and NICs, generated or custom cloud-config.
-- [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) ([v1.0.10](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster/releases/tag/v1.0.10), 3 weeks ago) - Terraform module to provision a Kubernetes cluster on Proxmox using Talos Linux. Automates node creation, Talos configuration, and integration with Proxmox, providing a secure and lightweight environment for homelabs or production use. Ideal for streamlined Kubernetes setup and management.
-- [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) ([v0.5.4](https://github.com/pascalinthecloud/terrastrata/releases/tag/v0.5.4), 3 weeks ago) - terrastrata is a lightweight self-hosted proxy that implements the Terraform Network Mirror Protocol. It fetches providers from the public registry on demand, caches them locally and in S3-compatible object storage, and serves subsequent requests entirely from cache — no repeated upstream calls, no internet dependency after first use.
 
 #### 🔨 My recent Pull Requests
 
+- [feat(helm): priorityClassName for the pods](https://github.com/pascalinthecloud/terrastrata/pull/89) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (today)
+- [feat: optional separate WAL volume (wal_storage)](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/30) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
+- [feat: default image v1.0.10 (chart 0.7.1)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/17) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (today)
+- [feat: optional wal_sender_timeout and wal_receiver_timeout](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/28) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
+- [feat: pin kubectl to 1.36.6, update AWS CLI to 2.44.5](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/pull/5) on [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) (today)
+- [Add unit and integration tests, fix the bugs they found](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/26) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
+- [feat: move to Ubuntu 26.04 LTS, test the image on pull requests](https://github.com/pascalinthecloud/personal-network-debugging-image/pull/8) on [pascalinthecloud/personal-network-debugging-image](https://github.com/pascalinthecloud/personal-network-debugging-image) (today)
 - [feat: support an existing Secret for the credentials (chart 0.7.0)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/16) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (1 week ago)
 - [docs: priority_class_name alone does not roll the instances](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/22) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (2 weeks ago)
 - [feat: optional priority_class_name and affinity](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/21) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (2 weeks ago)
-- [Update dependency astro to v7 [SECURITY]](https://github.com/pascalinthecloud/test-astro-for-docs/pull/4) on [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) (2 weeks ago)
-- [feat: Proxmox VE VM module with cloud-init](https://github.com/pascalinthecloud/terraform-proxmox-vm/pull/1) on [pascalinthecloud/terraform-proxmox-vm](https://github.com/pascalinthecloud/terraform-proxmox-vm) (2 weeks ago)
-- [Update dependency sharp to ^0.35.0 [SECURITY]](https://github.com/pascalinthecloud/test-astro-for-docs/pull/3) on [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) (2 weeks ago)
-- [chore(deps): lock file maintenance](https://github.com/pascalinthecloud/terrastrata/pull/76) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (2 weeks ago)
-- [chore(deps): lock file maintenance](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster/pull/112) on [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) (2 weeks ago)
-- [chore(deps): lock file maintenance](https://github.com/pascalinthecloud/sicherge.cloud/pull/11) on [pascalinthecloud/sicherge.cloud](https://github.com/pascalinthecloud/sicherge.cloud) (2 weeks ago)
-- [Lock file maintenance](https://github.com/pascalinthecloud/test-astro-for-docs/pull/2) on [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) (2 weeks ago)
 
 #### 📓 Gists I wrote
 

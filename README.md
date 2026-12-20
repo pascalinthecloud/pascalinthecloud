@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) - terrastrata is a lightweight self-hosted proxy that implements the Terraform Network Mirror Protocol. It fetches providers from the public registry on demand, caches them locally and in S3-compatible object storage, and serves subsequent requests entirely from cache — no repeated upstream calls, no internet dependency after first use. (today)
 - [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes. (today)
 - [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management. (today)
-- [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) -  (today)
-- [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) - A minimal Docker image with awscli, kubectl, curl, unzip & xxd based on Debian Slim. (today)
-- [pascalinthecloud/paperless-sane-consumer](https://github.com/pascalinthecloud/paperless-sane-consumer) -  (today)
-- [pascalinthecloud/personal-network-debugging-image](https://github.com/pascalinthecloud/personal-network-debugging-image) -  (today)
-- [pascalinthecloud/helm-bookstack-s3-backup](https://github.com/pascalinthecloud/helm-bookstack-s3-backup) - A Helm chart for automating Bookstack backups to a S3 bucket in Kubernetes. (today)
-- [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) - Terraform module to provision a Kubernetes cluster on Proxmox using Talos Linux. Automates node creation, Talos configuration, and integration with Proxmox, providing a secure and lightweight environment for homelabs or production use. Ideal for streamlined Kubernetes setup and management. (today)
-- [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) - terrastrata is a lightweight self-hosted proxy that implements the Terraform Network Mirror Protocol. It fetches providers from the public registry on demand, caches them locally and in S3-compatible object storage, and serves subsequent requests entirely from cache — no repeated upstream calls, no internet dependency after first use. (2 weeks ago)
+- [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) - A minimal Docker image with awscli, kubectl, curl, unzip & xxd based on Debian Slim. (1 day ago)
+- [pascalinthecloud/paperless-sane-consumer](https://github.com/pascalinthecloud/paperless-sane-consumer) -  (1 day ago)
+- [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) - Terraform module to provision a Kubernetes cluster on Proxmox using Talos Linux. Automates node creation, Talos configuration, and integration with Proxmox, providing a secure and lightweight environment for homelabs or production use. Ideal for streamlined Kubernetes setup and management. (1 day ago)
+- [pascalinthecloud/test-astro-for-docs](https://github.com/pascalinthecloud/test-astro-for-docs) -  (1 day ago)
+- [pascalinthecloud/helm-bookstack-s3-backup](https://github.com/pascalinthecloud/helm-bookstack-s3-backup) - A Helm chart for automating Bookstack backups to a S3 bucket in Kubernetes. (1 day ago)
+- [pascalinthecloud/personal-network-debugging-image](https://github.com/pascalinthecloud/personal-network-debugging-image) -  (1 day ago)
 - [pascalinthecloud/terraform-proxmox-vm](https://github.com/pascalinthecloud/terraform-proxmox-vm) - Terraform/OpenTofu module for Proxmox VE virtual machines with cloud-init: clone a template or import a cloud image, multiple disks and NICs, generated or custom cloud-config. (2 weeks ago)
 
 #### 🌱 My latest projects
@@ -28,41 +28,41 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) ([helm-paperless-s3-backup-0.7.1](https://github.com/pascalinthecloud/helm-paperless-s3-backup/releases/tag/helm-paperless-s3-backup-0.7.1), today) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes.
-- [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) ([v1.0.10](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/releases/tag/v1.0.10), today) - A minimal Docker image with awscli, kubectl, curl, unzip & xxd based on Debian Slim.
-- [pascalinthecloud/paperless-sane-consumer](https://github.com/pascalinthecloud/paperless-sane-consumer) ([v1.1.3](https://github.com/pascalinthecloud/paperless-sane-consumer/releases/tag/v1.1.3), today) - 
-- [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) ([v0.127.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.127.0), today) - Terraform / OpenTofu Provider for Proxmox VE
-- [rustfs/console](https://github.com/rustfs/console) ([v0.1.51](https://github.com/rustfs/console/releases/tag/v0.1.51), 2 days ago) - A modern, responsive web management console for RustFS distributed file system, built with Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS v4 + shadcn/ui.
-- [ovh/terraform-provider-ovh](https://github.com/ovh/terraform-provider-ovh) ([v3.0.0-rc.1](https://github.com/ovh/terraform-provider-ovh/releases/tag/v3.0.0-rc.1), 4 days ago) - 🚀 Terraform Provider for OVHcloud ☁️  - Manage your cloud infrastructure, domains, and services as code. Provision and configure OVHcloud resources with the power of Infrastructure as Code (IaC). Automate your entire OVHcloud stack effortlessly.
-- [ubiquiti-community/terraform-provider-unifi](https://github.com/ubiquiti-community/terraform-provider-unifi) ([v0.70.2](https://github.com/ubiquiti-community/terraform-provider-unifi/releases/tag/v0.70.2), 4 days ago) - Terraform provider for Unifi :satellite:
-- [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) ([v0.4.0](https://github.com/pascalinthecloud/terraform-module-cnpg-database/releases/tag/v0.4.0), 1 week ago) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management.
+- [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) ([v0.5.0](https://github.com/pascalinthecloud/terraform-module-cnpg-database/releases/tag/v0.5.0), today) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management.
+- [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) ([helm-paperless-s3-backup-0.7.1](https://github.com/pascalinthecloud/helm-paperless-s3-backup/releases/tag/helm-paperless-s3-backup-0.7.1), 1 day ago) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes.
+- [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) ([v1.0.10](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/releases/tag/v1.0.10), 1 day ago) - A minimal Docker image with awscli, kubectl, curl, unzip & xxd based on Debian Slim.
+- [pascalinthecloud/paperless-sane-consumer](https://github.com/pascalinthecloud/paperless-sane-consumer) ([v1.1.3](https://github.com/pascalinthecloud/paperless-sane-consumer/releases/tag/v1.1.3), 1 day ago) - 
+- [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) ([v0.127.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.127.0), 1 day ago) - Terraform / OpenTofu Provider for Proxmox VE
+- [rustfs/console](https://github.com/rustfs/console) ([v0.1.51](https://github.com/rustfs/console/releases/tag/v0.1.51), 3 days ago) - A modern, responsive web management console for RustFS distributed file system, built with Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS v4 + shadcn/ui.
+- [ovh/terraform-provider-ovh](https://github.com/ovh/terraform-provider-ovh) ([v3.0.0-rc.1](https://github.com/ovh/terraform-provider-ovh/releases/tag/v3.0.0-rc.1), 5 days ago) - 🚀 Terraform Provider for OVHcloud ☁️  - Manage your cloud infrastructure, domains, and services as code. Provision and configure OVHcloud resources with the power of Infrastructure as Code (IaC). Automate your entire OVHcloud stack effortlessly.
+- [ubiquiti-community/terraform-provider-unifi](https://github.com/ubiquiti-community/terraform-provider-unifi) ([v0.70.2](https://github.com/ubiquiti-community/terraform-provider-unifi/releases/tag/v0.70.2), 5 days ago) - Terraform provider for Unifi :satellite:
 - [fosrl/apple](https://github.com/fosrl/apple) ([mac-0.16.2](https://github.com/fosrl/apple/releases/tag/mac-0.16.2), 1 week ago) - Pangolin client for Apple devices
 - [pascalinthecloud/terraform-proxmox-vm](https://github.com/pascalinthecloud/terraform-proxmox-vm) ([v1.0.0](https://github.com/pascalinthecloud/terraform-proxmox-vm/releases/tag/v1.0.0), 2 weeks ago) - Terraform/OpenTofu module for Proxmox VE virtual machines with cloud-init: clone a template or import a cloud image, multiple disks and NICs, generated or custom cloud-config.
 
 #### 🔨 My recent Pull Requests
 
-- [feat(helm): priorityClassName for the pods](https://github.com/pascalinthecloud/terrastrata/pull/89) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (today)
-- [feat: optional separate WAL volume (wal_storage)](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/30) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
-- [feat: default image v1.0.10 (chart 0.7.1)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/17) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (today)
-- [feat: optional wal_sender_timeout and wal_receiver_timeout](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/28) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
-- [feat: pin kubectl to 1.36.6, update AWS CLI to 2.44.5](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/pull/5) on [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) (today)
-- [Add unit and integration tests, fix the bugs they found](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/26) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
-- [feat: move to Ubuntu 26.04 LTS, test the image on pull requests](https://github.com/pascalinthecloud/personal-network-debugging-image/pull/8) on [pascalinthecloud/personal-network-debugging-image](https://github.com/pascalinthecloud/personal-network-debugging-image) (today)
+- [fix(docs): override css-what to 8.1.0 for three moderate advisories](https://github.com/pascalinthecloud/terrastrata/pull/90) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (1 day ago)
+- [feat(helm): priorityClassName for the pods](https://github.com/pascalinthecloud/terrastrata/pull/89) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (1 day ago)
+- [feat: optional separate WAL volume (wal_storage)](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/30) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 day ago)
+- [feat: default image v1.0.10 (chart 0.7.1)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/17) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (1 day ago)
+- [feat: optional wal_sender_timeout and wal_receiver_timeout](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/28) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 day ago)
+- [feat: pin kubectl to 1.36.6, update AWS CLI to 2.44.5](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/pull/5) on [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) (1 day ago)
+- [Add unit and integration tests, fix the bugs they found](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/26) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 day ago)
+- [feat: move to Ubuntu 26.04 LTS, test the image on pull requests](https://github.com/pascalinthecloud/personal-network-debugging-image/pull/8) on [pascalinthecloud/personal-network-debugging-image](https://github.com/pascalinthecloud/personal-network-debugging-image) (1 day ago)
 - [feat: support an existing Secret for the credentials (chart 0.7.0)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/16) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (1 week ago)
 - [docs: priority_class_name alone does not roll the instances](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/22) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (2 weeks ago)
-- [feat: optional priority_class_name and affinity](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/21) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (2 weeks ago)
 
 #### 📓 Gists I wrote
 
-- [vSphere Snapshot via RestAPI](https://gist.github.com/ef867b66302a032b28d0a0f9c7bca78b) (4 months ago)
-- [vSphere Snapshot via pyvmomi](https://gist.github.com/f719f47bb986f6d565bee85f41bb75cd) (4 months ago)
+- [vSphere Snapshot via RestAPI](https://gist.github.com/ef867b66302a032b28d0a0f9c7bca78b) (5 months ago)
+- [vSphere Snapshot via pyvmomi](https://gist.github.com/f719f47bb986f6d565bee85f41bb75cd) (5 months ago)
 - [Change author of all git commits](https://gist.github.com/3dffbafd65d64dad546d0772d18690e0) (2 years ago)
 - [Google Photos Takeout - restore metadata out of json files](https://gist.github.com/00b330a0c14870c8afac2fa3bbfe8d73) (3 years ago)
 - [bumpme](https://gist.github.com/05998247f972db336d6fc804c3887c3c) (4 years ago)
 
 #### ⭐ Recent Stars
 
-- [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text (1 week ago)
+- [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text (2 weeks ago)
 - [teamspeak/teamspeak6-server](https://github.com/teamspeak/teamspeak6-server) - This TeamSpeak 6 Server Beta repository contains the latest beta version of the TeamSpeak 6 Server software, offering early access to improvements and bug fixes. This beta release is intended for testing and feedback before the stable version launch. (4 weeks ago)
 - [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (4 weeks ago)
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (1 month ago)

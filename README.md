@@ -28,7 +28,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) ([v0.5.0](https://github.com/pascalinthecloud/terraform-module-cnpg-database/releases/tag/v0.5.0), today) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management.
+- [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) ([v0.7.0](https://github.com/pascalinthecloud/terraform-module-cnpg-database/releases/tag/v0.7.0), today) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management.
 - [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) ([helm-paperless-s3-backup-0.7.1](https://github.com/pascalinthecloud/helm-paperless-s3-backup/releases/tag/helm-paperless-s3-backup-0.7.1), 1 day ago) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes.
 - [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) ([v1.0.10](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/releases/tag/v1.0.10), 1 day ago) - A minimal Docker image with awscli, kubectl, curl, unzip & xxd based on Debian Slim.
 - [pascalinthecloud/paperless-sane-consumer](https://github.com/pascalinthecloud/paperless-sane-consumer) ([v1.1.3](https://github.com/pascalinthecloud/paperless-sane-consumer/releases/tag/v1.1.3), 1 day ago) - 
@@ -41,6 +41,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat: optional smart_shutdown_timeout](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/33) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
+- [feat: extra PostgreSQL parameters (postgresql_parameters)](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/32) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
 - [fix(docs): override css-what to 8.1.0 for three moderate advisories](https://github.com/pascalinthecloud/terrastrata/pull/90) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (1 day ago)
 - [feat(helm): priorityClassName for the pods](https://github.com/pascalinthecloud/terrastrata/pull/89) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (1 day ago)
 - [feat: optional separate WAL volume (wal_storage)](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/30) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 day ago)
@@ -49,8 +51,6 @@
 - [feat: pin kubectl to 1.36.6, update AWS CLI to 2.44.5](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip/pull/5) on [pascalinthecloud/docker-awscli-kubectl-zip](https://github.com/pascalinthecloud/docker-awscli-kubectl-zip) (1 day ago)
 - [Add unit and integration tests, fix the bugs they found](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/26) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 day ago)
 - [feat: move to Ubuntu 26.04 LTS, test the image on pull requests](https://github.com/pascalinthecloud/personal-network-debugging-image/pull/8) on [pascalinthecloud/personal-network-debugging-image](https://github.com/pascalinthecloud/personal-network-debugging-image) (1 day ago)
-- [feat: support an existing Secret for the credentials (chart 0.7.0)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/16) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (1 week ago)
-- [docs: priority_class_name alone does not roll the instances](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/22) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (2 weeks ago)
 
 #### 📓 Gists I wrote
 

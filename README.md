@@ -41,6 +41,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat!: manage the whole node lifecycle with Terraform](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster/pull/118) on [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) (today)
+- [refactor: add shared fetch, flight, iox and pullthrough packages](https://github.com/pascalinthecloud/terrastrata/pull/92) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (today)
 - [ci: check the docs reference pages against the module](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/35) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (4 days ago)
 - [chore(release): v0.6.0](https://github.com/pascalinthecloud/terrastrata/pull/91) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (4 days ago)
 - [docs: Astro documentation site on GitHub Pages](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/34) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (4 days ago)
@@ -49,8 +51,6 @@
 - [fix(docs): override css-what to 8.1.0 for three moderate advisories](https://github.com/pascalinthecloud/terrastrata/pull/90) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (5 days ago)
 - [feat(helm): priorityClassName for the pods](https://github.com/pascalinthecloud/terrastrata/pull/89) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (5 days ago)
 - [feat: optional separate WAL volume (wal_storage)](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/30) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (5 days ago)
-- [feat: default image v1.0.10 (chart 0.7.1)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/17) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (5 days ago)
-- [feat: optional wal_sender_timeout and wal_receiver_timeout](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/28) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (5 days ago)
 
 #### 📓 Gists I wrote
 

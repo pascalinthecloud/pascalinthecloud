@@ -28,8 +28,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [fosrl/apple](https://github.com/fosrl/apple) ([ios-0.16.0](https://github.com/fosrl/apple/releases/tag/ios-0.16.0), today) - Pangolin client for Apple devices
 - [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) ([helm-paperless-s3-backup-0.8.0](https://github.com/pascalinthecloud/helm-paperless-s3-backup/releases/tag/helm-paperless-s3-backup-0.8.0), 1 day ago) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes.
-- [fosrl/apple](https://github.com/fosrl/apple) ([mac-0.17.0](https://github.com/fosrl/apple/releases/tag/mac-0.17.0), 1 day ago) - Pangolin client for Apple devices
 - [rustfs/console](https://github.com/rustfs/console) ([v0.1.53](https://github.com/rustfs/console/releases/tag/v0.1.53), 1 day ago) - A modern, responsive web management console for RustFS distributed file system, built with Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS v4 + shadcn/ui.
 - [pascalinthecloud/terraform-proxmox-talos-cluster](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster) ([v2.0.0](https://github.com/pascalinthecloud/terraform-proxmox-talos-cluster/releases/tag/v2.0.0), 3 days ago) - Terraform module to provision a Kubernetes cluster on Proxmox using Talos Linux. Automates node creation, Talos configuration, and integration with Proxmox, providing a secure and lightweight environment for homelabs or production use. Ideal for streamlined Kubernetes setup and management.
 - [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) ([v0.6.0](https://github.com/pascalinthecloud/terrastrata/releases/tag/v0.6.0), 1 week ago) - terrastrata is a lightweight self-hosted proxy that implements the Terraform Network Mirror Protocol. It fetches providers from the public registry on demand, caches them locally and in S3-compatible object storage, and serves subsequent requests entirely from cache — no repeated upstream calls, no internet dependency after first use.
@@ -41,6 +41,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix: use `api_timeout` when creating disks through storage drs](https://github.com/vmware/terraform-provider-vsphere/pull/2821) on [vmware/terraform-provider-vsphere](https://github.com/vmware/terraform-provider-vsphere) (today)
 - [fix: retry a broken copy, never unzip leftovers (chart 0.8.0)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/18) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (1 day ago)
 - [fix(docs): override css-select to 7 for the domutils advisories](https://github.com/pascalinthecloud/terrastrata/pull/93) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (3 days ago)
 - [Rework verification and prepare for release](https://github.com/pascalinthecloud/gimme-that-iso/pull/6) on [pascalinthecloud/gimme-that-iso](https://github.com/pascalinthecloud/gimme-that-iso) (3 days ago)
@@ -50,7 +51,6 @@
 - [chore(release): v0.6.0](https://github.com/pascalinthecloud/terrastrata/pull/91) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (1 week ago)
 - [docs: Astro documentation site on GitHub Pages](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/34) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 week ago)
 - [feat: optional smart_shutdown_timeout](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/33) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 week ago)
-- [feat: extra PostgreSQL parameters (postgresql_parameters)](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/32) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 week ago)
 
 #### 📓 Gists I wrote
 

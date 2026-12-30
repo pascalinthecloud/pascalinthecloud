@@ -41,6 +41,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat: client certificate authentication and custom pg_hba rules](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/37) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (today)
 - [fix: use `api_timeout` when creating disks through storage drs](https://github.com/vmware/terraform-provider-vsphere/pull/2821) on [vmware/terraform-provider-vsphere](https://github.com/vmware/terraform-provider-vsphere) (1 day ago)
 - [fix: retry a broken copy, never unzip leftovers (chart 0.8.0)](https://github.com/pascalinthecloud/helm-paperless-s3-backup/pull/18) on [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) (2 days ago)
 - [fix(docs): override css-select to 7 for the domutils advisories](https://github.com/pascalinthecloud/terrastrata/pull/93) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (4 days ago)
@@ -50,7 +51,6 @@
 - [ci: check the docs reference pages against the module](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/35) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 week ago)
 - [chore(release): v0.6.0](https://github.com/pascalinthecloud/terrastrata/pull/91) on [pascalinthecloud/terrastrata](https://github.com/pascalinthecloud/terrastrata) (1 week ago)
 - [docs: Astro documentation site on GitHub Pages](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/34) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 week ago)
-- [feat: optional smart_shutdown_timeout](https://github.com/pascalinthecloud/terraform-module-cnpg-database/pull/33) on [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) (1 week ago)
 
 #### 📓 Gists I wrote
 
@@ -62,6 +62,7 @@
 
 #### ⭐ Recent Stars
 
+- [cilium/cilium](https://github.com/cilium/cilium) - eBPF-based Networking, Security, and Observability (today)
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (1 week ago)
 - [JJanyar/tripframe](https://github.com/JJanyar/tripframe) - Free, open-source dashcam footage viewer in your browser: every clip by day and time, front and rear in sync, frame by frame, GPS route on a map. Nothing is uploaded. (1 week ago)
 - [RobXYZ/viofosync](https://github.com/RobXYZ/viofosync) - Self-hosted web app for automatically downloading, browsing, editing and exporting recordings from a Viofo dashcam over Wi-Fi. (1 week ago)
@@ -71,7 +72,6 @@
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (1 month ago)
 - [Brick-Force-Aurora/Brick-Force](https://github.com/Brick-Force-Aurora/Brick-Force) -  (1 month ago)
 - [TecnaGamer/BeamNG.Earth](https://github.com/TecnaGamer/BeamNG.Earth) - A 1:1 scale streamed Earth for BeamNG.drive: real elevation and satellite imagery, floating origin, LOD streaming from a companion server (1 month ago)
-- [maziggy/bambuddy](https://github.com/maziggy/bambuddy) - Your Bambu Lab. No Cloud. Your Rules.  Self-hosted command center for Bambu Lab — from one A1 to an entire print farm.  (1 month ago)
 
 #### 👯 Check out some of my recent followers
 

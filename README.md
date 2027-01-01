@@ -28,7 +28,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [rustfs/console](https://github.com/rustfs/console) ([v0.1.54](https://github.com/rustfs/console/releases/tag/v0.1.54), 1 day ago) - A modern, responsive web management console for RustFS distributed file system, built with Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS v4 + shadcn/ui.
+- [rustfs/console](https://github.com/rustfs/console) ([v0.1.55](https://github.com/rustfs/console/releases/tag/v0.1.55), today) - A modern, responsive web management console for RustFS distributed file system, built with Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS v4 + shadcn/ui.
 - [pascalinthecloud/terraform-module-cnpg-database](https://github.com/pascalinthecloud/terraform-module-cnpg-database) ([v0.8.0](https://github.com/pascalinthecloud/terraform-module-cnpg-database/releases/tag/v0.8.0), 1 day ago) - Terraform module for declarative PostgreSQL cluster and database creation in CloudNative-PG with automatic user and secret management.
 - [fosrl/apple](https://github.com/fosrl/apple) ([ios-0.16.0](https://github.com/fosrl/apple/releases/tag/ios-0.16.0), 3 days ago) - Pangolin client for Apple devices
 - [pascalinthecloud/helm-paperless-s3-backup](https://github.com/pascalinthecloud/helm-paperless-s3-backup) ([helm-paperless-s3-backup-0.8.0](https://github.com/pascalinthecloud/helm-paperless-s3-backup/releases/tag/helm-paperless-s3-backup-0.8.0), 4 days ago) - A Helm chart for automating Paperless NGX backups to a S3 bucket in Kubernetes.
